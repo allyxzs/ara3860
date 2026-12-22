@@ -1,0 +1,10 @@
+name: ara3860
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Home Access Audit — accessibility evaluator for accessible home with a local checklist and exportable report (ARA 3860, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3860:
+    main: src/main.cr
